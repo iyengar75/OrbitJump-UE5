@@ -1,0 +1,30 @@
+# UE5 Gitignore
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+
+# Raw source assets (staged for import, not needed in git - .uasset files are the real assets)
+# Uncomment below if you want to exclude raw assets to save space:
+# Content/Meshes/**/*.fbx
+# Content/Meshes/**/*.obj
+# Content/Textures/**/*.png
+# Content/Textures/**/*.tif
+# Content/Audio/**/*.wav
+
+# Backup files
+*.uproject.full
+*.bak

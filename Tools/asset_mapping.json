@@ -1,0 +1,2123 @@
+[
+  {
+    "source": "Assets/GameAssets/CustomModels/Meshy_AI_Asteroid_Voyager_0106092234_texture_fbx/Meshy_AI_Asteroid_Voyager_0106092234_texture.fbx",
+    "target": "Content/Meshes/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Meshy AI asteroid model"
+  },
+  {
+    "source": "Assets/GameAssets/CustomModels/Torus.fbx",
+    "target": "Content/Meshes/Asteroid/Torus.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Torus asteroid ring"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/egipt.FBX",
+    "target": "Content/Meshes/Planets/egipt.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/forest.FBX",
+    "target": "Content/Meshes/Planets/forest.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/havay.FBX",
+    "target": "Content/Meshes/Planets/havay.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/ice.FBX",
+    "target": "Content/Meshes/Planets/ice.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/ice_gray.FBX",
+    "target": "Content/Meshes/Planets/ice_gray.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/orange_planet.FBX",
+    "target": "Content/Meshes/Planets/orange_planet.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/pine.FBX",
+    "target": "Content/Meshes/Planets/pine.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/models/skysphere.FBX",
+    "target": "Content/Meshes/Planets/skysphere.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Unity planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/GG-0001.obj",
+    "target": "Content/Meshes/PixelPlanets/GG-0001.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/GG-0002.obj",
+    "target": "Content/Meshes/PixelPlanets/GG-0002.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/NL-0001.obj",
+    "target": "Content/Meshes/PixelPlanets/NL-0001.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/RP-0002.obj",
+    "target": "Content/Meshes/PixelPlanets/RP-0002.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0002.obj",
+    "target": "Content/Meshes/PixelPlanets/SE-0002.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0003.obj",
+    "target": "Content/Meshes/PixelPlanets/SE-0003.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0005.obj",
+    "target": "Content/Meshes/PixelPlanets/SE-0005.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0006.obj",
+    "target": "Content/Meshes/PixelPlanets/SE-0006.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0009.obj",
+    "target": "Content/Meshes/PixelPlanets/SE-0009.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Pixel planet model"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/GG-0001.mtl",
+    "target": "Content/Meshes/PixelPlanets/GG-0001.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/GG-0002.mtl",
+    "target": "Content/Meshes/PixelPlanets/GG-0002.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/NL-0001.mtl",
+    "target": "Content/Meshes/PixelPlanets/NL-0001.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/RP-0002.mtl",
+    "target": "Content/Meshes/PixelPlanets/RP-0002.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0002.mtl",
+    "target": "Content/Meshes/PixelPlanets/SE-0002.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0003.mtl",
+    "target": "Content/Meshes/PixelPlanets/SE-0003.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0005.mtl",
+    "target": "Content/Meshes/PixelPlanets/SE-0005.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0006.mtl",
+    "target": "Content/Meshes/PixelPlanets/SE-0006.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0009.mtl",
+    "target": "Content/Meshes/PixelPlanets/SE-0009.mtl",
+    "type": "data",
+    "format": "mtl",
+    "notes": "MTL material for OBJ"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Models/SM_Rocks_01.fbx",
+    "target": "Content/Meshes/Rocks/SM_Rocks_01.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Stylized rock model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Models/SM_Rocks_02.fbx",
+    "target": "Content/Meshes/Rocks/SM_Rocks_02.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Stylized rock model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Models/SM_Rocks_03.fbx",
+    "target": "Content/Meshes/Rocks/SM_Rocks_03.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Stylized rock model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Models/SM_Rocks_04.fbx",
+    "target": "Content/Meshes/Rocks/SM_Rocks_04.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Stylized rock model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Models/SM_Rocks_05.fbx",
+    "target": "Content/Meshes/Rocks/SM_Rocks_05.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Stylized rock model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/Beamer.obj",
+    "target": "Content/Meshes/Ships/Beamer.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/Cutter.obj",
+    "target": "Content/Meshes/Ships/Cutter.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/Scout.obj",
+    "target": "Content/Meshes/Ships/Scout.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/Skimmer.obj",
+    "target": "Content/Meshes/Ships/Skimmer.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/Swirler.obj",
+    "target": "Content/Meshes/Ships/Swirler.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/The Ram.obj",
+    "target": "Content/Meshes/Ships/The Ram.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/Tri-Shot.obj",
+    "target": "Content/Meshes/Ships/Tri-Shot.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Models/V-Shooter.obj",
+    "target": "Content/Meshes/Ships/V-Shooter.obj",
+    "type": "mesh",
+    "format": "obj",
+    "notes": "Voxel ship model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ExplosivesPackage/Models/ExplosivesPackage.fbx",
+    "target": "Content/Meshes/Explosives/ExplosivesPackage.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Explosives model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Shield/Shield.FBX",
+    "target": "Content/Meshes/Shield/Shield.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "Shield model"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/AreaLine.fbx",
+    "target": "Content/Meshes/Environment/AreaLine.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/CornerWall.fbx",
+    "target": "Content/Meshes/Environment/CornerWall.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/EndWall.fbx",
+    "target": "Content/Meshes/Environment/EndWall.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/FloorLong.fbx",
+    "target": "Content/Meshes/Environment/FloorLong.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/FloorMiddle.fbx",
+    "target": "Content/Meshes/Environment/FloorMiddle.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/FloorShort.fbx",
+    "target": "Content/Meshes/Environment/FloorShort.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/FloorTiny.fbx",
+    "target": "Content/Meshes/Environment/FloorTiny.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/LongOverhangWall.fbx",
+    "target": "Content/Meshes/Environment/LongOverhangWall.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/Railing.fbx",
+    "target": "Content/Meshes/Environment/Railing.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/SideWall.fbx",
+    "target": "Content/Meshes/Environment/SideWall.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/SmallLight.fbx",
+    "target": "Content/Meshes/Environment/SmallLight.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/Stairs.fbx",
+    "target": "Content/Meshes/Environment/Stairs.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Models/Step.fbx",
+    "target": "Content/Meshes/Environment/Step.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "ParticlePack environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Models/IceLance.FBX",
+    "target": "Content/Meshes/Effects/IceLance.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Models/IceShard.FBX",
+    "target": "Content/Meshes/Effects/IceShard.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Models/RockDebris.FBX",
+    "target": "Content/Meshes/Effects/RockDebris.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Models/RockSpike.FBX",
+    "target": "Content/Meshes/Effects/RockSpike.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Animations/@EllenIdle.fbx",
+    "target": "Content/Meshes/Effects/@EllenIdle.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "misc_effects_anim"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Models/Candle.fbx",
+    "target": "Content/Meshes/Effects/Candle.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Models/Ellen.fbx",
+    "target": "Content/Meshes/Effects/Ellen.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Models/FireFly.fbx",
+    "target": "Content/Meshes/Effects/FireFly.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Models/Flakes.fbx",
+    "target": "Content/Meshes/Effects/Flakes.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Models/RockDebris.FBX",
+    "target": "Content/Meshes/Effects/RockDebris.FBX",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Models/DropSplash.fbx",
+    "target": "Content/Meshes/Effects/DropSplash.fbx",
+    "type": "mesh",
+    "format": "fbx",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/CustomModels/Meshy_AI_Asteroid_Voyager_0106092234_texture_fbx/Meshy_AI_Asteroid_Voyager_0106092234_texture.png",
+    "target": "Content/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Meshy AI asteroid texture"
+  },
+  {
+    "source": "Assets/GameAssets/CustomModels/Meshy_AI_Asteroid_Voyager_0106092234_texture_fbx/Meshy_AI_Asteroid_Voyager_0106092234_texture_metallic.png",
+    "target": "Content/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_metallic.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Meshy AI asteroid texture"
+  },
+  {
+    "source": "Assets/GameAssets/CustomModels/Meshy_AI_Asteroid_Voyager_0106092234_texture_fbx/Meshy_AI_Asteroid_Voyager_0106092234_texture_normal.png",
+    "target": "Content/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_normal.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Meshy AI asteroid texture"
+  },
+  {
+    "source": "Assets/GameAssets/CustomModels/Meshy_AI_Asteroid_Voyager_0106092234_texture_fbx/Meshy_AI_Asteroid_Voyager_0106092234_texture_roughness.png",
+    "target": "Content/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_roughness.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Meshy AI asteroid texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/GG-0001.png",
+    "target": "Content/Textures/PixelPlanets/GG-0001.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/GG-0002.png",
+    "target": "Content/Textures/PixelPlanets/GG-0002.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/NL-0001.png",
+    "target": "Content/Textures/PixelPlanets/NL-0001.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/RP-0002.png",
+    "target": "Content/Textures/PixelPlanets/RP-0002.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0002.png",
+    "target": "Content/Textures/PixelPlanets/SE-0002.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0003.png",
+    "target": "Content/Textures/PixelPlanets/SE-0003.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0005.png",
+    "target": "Content/Textures/PixelPlanets/SE-0005.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0006.png",
+    "target": "Content/Textures/PixelPlanets/SE-0006.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/NewPlanets/PixelPlanet1_TOON/SE-0009.png",
+    "target": "Content/Textures/PixelPlanets/SE-0009.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Pixel planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/Materials/color_webgl.png",
+    "target": "Content/Textures/Planets/color_webgl.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Planets/Materials/stars.png",
+    "target": "Content/Textures/Planets/stars.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Planet texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Textures/T_Rocks_01_Base.png",
+    "target": "Content/Textures/Rocks/T_Rocks_01_Base.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Rock texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/JC_StylizedRocks_Lite/Textures/T_Rocks_01_Normal.png",
+    "target": "Content/Textures/Rocks/T_Rocks_01_Normal.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Rock texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/1_back.png",
+    "target": "Content/Textures/Ships/1_back.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/1_down.png",
+    "target": "Content/Textures/Ships/1_down.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/1_front.png",
+    "target": "Content/Textures/Ships/1_front.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/1_left.png",
+    "target": "Content/Textures/Ships/1_left.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/1_right.png",
+    "target": "Content/Textures/Ships/1_right.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/1_up.png",
+    "target": "Content/Textures/Ships/1_up.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Voxel Ships/Materials/ModelTexture.png",
+    "target": "Content/Textures/Ships/ModelTexture.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Ship texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ExplosivesPackage/Textures/ExplosivesDiffuse.png",
+    "target": "Content/Textures/Explosives/ExplosivesDiffuse.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Explosives texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ExplosivesPackage/Textures/ExplosivesNormals.png",
+    "target": "Content/Textures/Explosives/ExplosivesNormals.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Explosives texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ExplosivesPackage/Textures/ExplosivesSpecular.png",
+    "target": "Content/Textures/Explosives/ExplosivesSpecular.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Explosives texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ExplosivesPackage/Textures/ExplosivesSpecularDiffuse.tga",
+    "target": "Content/Textures/Explosives/ExplosivesSpecularDiffuse.tga",
+    "type": "texture",
+    "format": "tga",
+    "notes": "Explosives texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Shield/Textures/Shield_Bump.png",
+    "target": "Content/Textures/Shield/Shield_Bump.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Shield texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Shield/Textures/Shield_Diffuse.png",
+    "target": "Content/Textures/Shield/Shield_Diffuse.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Shield texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Shield/Textures/Shield_Specular.png",
+    "target": "Content/Textures/Shield/Shield_Specular.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Shield texture"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/1sky_back.exr",
+    "target": "Content/Textures/BlackHole/1sky_back.exr",
+    "type": "texture",
+    "format": "exr",
+    "notes": "Black hole skybox"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/1sky_down.exr",
+    "target": "Content/Textures/BlackHole/1sky_down.exr",
+    "type": "texture",
+    "format": "exr",
+    "notes": "Black hole skybox"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/1sky_front.exr",
+    "target": "Content/Textures/BlackHole/1sky_front.exr",
+    "type": "texture",
+    "format": "exr",
+    "notes": "Black hole skybox"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/1sky_left.exr",
+    "target": "Content/Textures/BlackHole/1sky_left.exr",
+    "type": "texture",
+    "format": "exr",
+    "notes": "Black hole skybox"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/1sky_right.exr",
+    "target": "Content/Textures/BlackHole/1sky_right.exr",
+    "type": "texture",
+    "format": "exr",
+    "notes": "Black hole skybox"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/1sky_up.exr",
+    "target": "Content/Textures/BlackHole/1sky_up.exr",
+    "type": "texture",
+    "format": "exr",
+    "notes": "Black hole skybox"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/Fast Mobile Black Hole URP/Textures/BlackHole/Blac_holeBLB.png",
+    "target": "Content/Textures/BlackHole/Blac_holeBLB.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "Black hole blob texture"
+  },
+  {
+    "source": "Assets/GameAssets/Skybox/dario-bronnimann-hNQwIirOseE-unsplash.jpg",
+    "target": "Content/Textures/Skybox/dario-bronnimann-hNQwIirOseE-unsplash.jpg",
+    "type": "texture",
+    "format": "jpg",
+    "notes": "Skybox panoramic"
+  },
+  {
+    "source": "Assets/GameAssets/Sprites/Refresh.png",
+    "target": "Content/Textures/UI/Refresh.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "UI sprite"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteFloor_Albedo.tif",
+    "target": "Content/Textures/Effects/ConcreteFloor_Albedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteFloor_AmbientOcclusion.tif",
+    "target": "Content/Textures/Effects/ConcreteFloor_AmbientOcclusion.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteFloor_MetallicSmooth.tif",
+    "target": "Content/Textures/Effects/ConcreteFloor_MetallicSmooth.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteFloor_Normal.tif",
+    "target": "Content/Textures/Effects/ConcreteFloor_Normal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteWall_Albedo.tif",
+    "target": "Content/Textures/Effects/ConcreteWall_Albedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteWall_AmbientOcclusion.tif",
+    "target": "Content/Textures/Effects/ConcreteWall_AmbientOcclusion.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteWall_MetallicSmooth.tif",
+    "target": "Content/Textures/Effects/ConcreteWall_MetallicSmooth.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/ConcreteWall_normal.tif",
+    "target": "Content/Textures/Effects/ConcreteWall_normal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/MetalTrim_Albedo.tif",
+    "target": "Content/Textures/Effects/MetalTrim_Albedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/MetalTrim_MetallicSmooth.tif",
+    "target": "Content/Textures/Effects/MetalTrim_MetallicSmooth.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/MetalTrim_Normal.tif",
+    "target": "Content/Textures/Effects/MetalTrim_Normal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/PaintLines_Albedo.tif",
+    "target": "Content/Textures/Effects/PaintLines_Albedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/Shared/Environment/Textures/PaintLines_normal.tif",
+    "target": "Content/Textures/Effects/PaintLines_normal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "environment"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/EnergyEffect.tif",
+    "target": "Content/Textures/Effects/EnergyEffect.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Explosion.tif",
+    "target": "Content/Textures/Effects/Explosion.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/ExplosionEmission.tif",
+    "target": "Content/Textures/Effects/ExplosionEmission.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/FireBallEmission.tif",
+    "target": "Content/Textures/Effects/FireBallEmission.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/FireExplosion.tif",
+    "target": "Content/Textures/Effects/FireExplosion.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Fireball.tif",
+    "target": "Content/Textures/Effects/Fireball.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Flame02.tif",
+    "target": "Content/Textures/Effects/Flame02.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Flame03.tif",
+    "target": "Content/Textures/Effects/Flame03.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Flame04.tif",
+    "target": "Content/Textures/Effects/Flame04.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/LargeFlame01.tif",
+    "target": "Content/Textures/Effects/LargeFlame01.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/LargeFlame02.tif",
+    "target": "Content/Textures/Effects/LargeFlame02.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Lightning.tif",
+    "target": "Content/Textures/Effects/Lightning.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/LightningTrail.tif",
+    "target": "Content/Textures/Effects/LightningTrail.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/MediumFlame01.tif",
+    "target": "Content/Textures/Effects/MediumFlame01.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/MediumFlame01Emission.tif",
+    "target": "Content/Textures/Effects/MediumFlame01Emission.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/MediumFlame03.tif",
+    "target": "Content/Textures/Effects/MediumFlame03.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/MedumFlame02.tif",
+    "target": "Content/Textures/Effects/MedumFlame02.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/RoundSoftParticle.tif",
+    "target": "Content/Textures/Effects/RoundSoftParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/SmokePuff01.tif",
+    "target": "Content/Textures/Effects/SmokePuff01.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/SmokePuffNormal.tif",
+    "target": "Content/Textures/Effects/SmokePuffNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/SphereNormal.tif",
+    "target": "Content/Textures/Effects/SphereNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/TinyFlame.tif",
+    "target": "Content/Textures/Effects/TinyFlame.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/shockwave.tif",
+    "target": "Content/Textures/Effects/shockwave.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Debris.png",
+    "target": "Content/Textures/Effects/Debris.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Ramp02.png",
+    "target": "Content/Textures/Effects/Ramp02.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/Ramp03.png",
+    "target": "Content/Textures/Effects/Ramp03.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/SmokePuff02.png",
+    "target": "Content/Textures/Effects/SmokePuff02.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/TinyStones.png",
+    "target": "Content/Textures/Effects/TinyStones.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Fire & Explosion Effects/Textures/ramp01.png",
+    "target": "Content/Textures/Effects/ramp01.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "fire_explosion"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopDropAlbedo.tif",
+    "target": "Content/Textures/Effects/GoopDropAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopDropNormals.tif",
+    "target": "Content/Textures/Effects/GoopDropNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopPoolAlbedo.tif",
+    "target": "Content/Textures/Effects/GoopPoolAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopPoolNormals.tif",
+    "target": "Content/Textures/Effects/GoopPoolNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopSprayAlbedo.tif",
+    "target": "Content/Textures/Effects/GoopSprayAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopSprayNormals.tif",
+    "target": "Content/Textures/Effects/GoopSprayNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/GoopStreamAlbedo.tif",
+    "target": "Content/Textures/Effects/GoopStreamAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Goop Effects/Textures/SplatAlbedo.tif",
+    "target": "Content/Textures/Effects/SplatAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "goop_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/FlameRoundGreyParticleSheet.tif",
+    "target": "Content/Textures/Effects/FlameRoundGreyParticleSheet.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/ImpactSplashParticle.tif",
+    "target": "Content/Textures/Effects/ImpactSplashParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/WaterDropParticle.tif",
+    "target": "Content/Textures/Effects/WaterDropParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/WaterMistSoftParticle.tif",
+    "target": "Content/Textures/Effects/WaterMistSoftParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/WaterRippleEdgeParticle.tif",
+    "target": "Content/Textures/Effects/WaterRippleEdgeParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/WaterRipplesParticle.tif",
+    "target": "Content/Textures/Effects/WaterRipplesParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Legacy Particles/Textures/WaterfallDropTexture.tif",
+    "target": "Content/Textures/Effects/WaterfallDropTexture.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "legacy_particles"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/EarthCrackAlbedo.tif",
+    "target": "Content/Textures/Effects/EarthCrackAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/EarthCrackEmissive.tif",
+    "target": "Content/Textures/Effects/EarthCrackEmissive.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/EarthCrackNormal.tif",
+    "target": "Content/Textures/Effects/EarthCrackNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/FireBallEmission.tif",
+    "target": "Content/Textures/Effects/FireBallEmission_magic_effects.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "renamed due to conflict; magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/Fireball.tif",
+    "target": "Content/Textures/Effects/Fireball.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/IceCurvature.tif",
+    "target": "Content/Textures/Effects/IceCurvature.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/IceNormals.tif",
+    "target": "Content/Textures/Effects/IceNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/RocksAlbedoEmissive.tif",
+    "target": "Content/Textures/Effects/RocksAlbedoEmissive.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/DustPuffSmall.png",
+    "target": "Content/Textures/Effects/DustPuffSmall.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/IceGrey.png",
+    "target": "Content/Textures/Effects/IceGrey.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/Ramp01.png",
+    "target": "Content/Textures/Effects/Ramp01_magic_effects.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "renamed due to conflict; magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/Ramp02.png",
+    "target": "Content/Textures/Effects/Ramp02_magic_effects.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "renamed due to conflict; magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/Ramp03.png",
+    "target": "Content/Textures/Effects/Ramp03_magic_effects.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "renamed due to conflict; magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/SmokePuff.png",
+    "target": "Content/Textures/Effects/SmokePuff.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/RockNormal.tga",
+    "target": "Content/Textures/Effects/RockNormal.tga",
+    "type": "texture",
+    "format": "tga",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/RocksAlbedo.tga",
+    "target": "Content/Textures/Effects/RocksAlbedo.tga",
+    "type": "texture",
+    "format": "tga",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Magic Effects/Textures/RocksSpecGloss.tga",
+    "target": "Content/Textures/Effects/RocksSpecGloss.tga",
+    "type": "texture",
+    "format": "tga",
+    "notes": "magic_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/CandleFlame.tif",
+    "target": "Content/Textures/Effects/CandleFlame.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/Clouds01.tif",
+    "target": "Content/Textures/Effects/Clouds01.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/DissolveChunks.tif",
+    "target": "Content/Textures/Effects/DissolveChunks.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/FireFlyAlbedo.tif",
+    "target": "Content/Textures/Effects/FireFlyAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/FireFlyEmission.tif",
+    "target": "Content/Textures/Effects/FireFlyEmission.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/HexagonPattern_Albedo.tif",
+    "target": "Content/Textures/Effects/HexagonPattern_Albedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/HexagonPattern_Normal.tif",
+    "target": "Content/Textures/Effects/HexagonPattern_Normal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/HexagonPattern_Opt.tif",
+    "target": "Content/Textures/Effects/HexagonPattern_Opt.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/SmokeySteam.tif",
+    "target": "Content/Textures/Effects/SmokeySteam.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/SparkParticle.tif",
+    "target": "Content/Textures/Effects/SparkParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/noise.tif",
+    "target": "Content/Textures/Effects/noise.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/Clouds02.png",
+    "target": "Content/Textures/Effects/Clouds02.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/DustMote.png",
+    "target": "Content/Textures/Effects/DustMote.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/DustPuffSmall.png",
+    "target": "Content/Textures/Effects/DustPuffSmall.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/FireFlyWings.png",
+    "target": "Content/Textures/Effects/FireFlyWings.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/Ramp01.png",
+    "target": "Content/Textures/Effects/Ramp01_misc_effects.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "renamed due to conflict; misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/SmokePuff.png",
+    "target": "Content/Textures/Effects/SmokePuff_misc_effects.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "renamed due to conflict; misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Misc Effects/Textures/Stripes.png",
+    "target": "Content/Textures/Effects/Stripes.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "misc_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/Flame01.tif",
+    "target": "Content/Textures/Effects/Flame01.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/SmokeLoop01.tif",
+    "target": "Content/Textures/Effects/SmokeLoop01.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/SmokeLoop02.tif",
+    "target": "Content/Textures/Effects/SmokeLoop02.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/SmokePuffNormal.tif",
+    "target": "Content/Textures/Effects/SmokePuffNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/WispySmokeNormal.tif",
+    "target": "Content/Textures/Effects/WispySmokeNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/smokeysteam.tif",
+    "target": "Content/Textures/Effects/smokeysteam.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/wispySmoke.tif",
+    "target": "Content/Textures/Effects/wispySmoke.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/SmokePuff.png",
+    "target": "Content/Textures/Effects/SmokePuff_smoke_steam.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "renamed due to conflict; smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/TinyStones.png",
+    "target": "Content/Textures/Effects/TinyStones.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Smoke & Steam Effects/Textures/Twinkle.png",
+    "target": "Content/Textures/Effects/Twinkle.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "smoke_steam"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/RippleNormal.tif",
+    "target": "Content/Textures/Effects/RippleNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SphereAlbedo.tif",
+    "target": "Content/Textures/Effects/SphereAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SplashAlbedo.tif",
+    "target": "Content/Textures/Effects/SplashAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SplashDropAlbedo.tif",
+    "target": "Content/Textures/Effects/SplashDropAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SplashDropNormal.tif",
+    "target": "Content/Textures/Effects/SplashDropNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SplashNormal.tif",
+    "target": "Content/Textures/Effects/SplashNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SplatAlbedo.tif",
+    "target": "Content/Textures/Effects/SplatAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/SplatNormal.tif",
+    "target": "Content/Textures/Effects/SplatNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/WaterNormal.tif",
+    "target": "Content/Textures/Effects/WaterNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Water Effects/Textures/RippleAlbedo.png",
+    "target": "Content/Textures/Effects/RippleAlbedo.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "water_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/BulletHoleMetalThroughAlbedo.tif",
+    "target": "Content/Textures/Effects/BulletHoleMetalThroughAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/BulletHoleMetalThroughNormal.tif",
+    "target": "Content/Textures/Effects/BulletHoleMetalThroughNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/BulletHoleRockAlbedo.tif",
+    "target": "Content/Textures/Effects/BulletHoleRockAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/BulletHoleRockHeight.tif",
+    "target": "Content/Textures/Effects/BulletHoleRockHeight.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/BulletHoleRockNormal.tif",
+    "target": "Content/Textures/Effects/BulletHoleRockNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/FleshBulletHoleAlbedo.tif",
+    "target": "Content/Textures/Effects/FleshBulletHoleAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/FleshBulletHoleHeight.tif",
+    "target": "Content/Textures/Effects/FleshBulletHoleHeight.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/FleshBulletHoleNormal.tif",
+    "target": "Content/Textures/Effects/FleshBulletHoleNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/FleshNormals.tif",
+    "target": "Content/Textures/Effects/FleshNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/GoopSprayAlbedo.tif",
+    "target": "Content/Textures/Effects/GoopSprayAlbedo_weapon_effects.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "renamed due to conflict; weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/GoopSprayNormal.tif",
+    "target": "Content/Textures/Effects/GoopSprayNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/GoopStreakAlbedo.tif",
+    "target": "Content/Textures/Effects/GoopStreakAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/GoopStreakNormal.tif",
+    "target": "Content/Textures/Effects/GoopStreakNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/MuzzleFlashFront.tif",
+    "target": "Content/Textures/Effects/MuzzleFlashFront.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/SandDecalAlbedo.tif",
+    "target": "Content/Textures/Effects/SandDecalAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/SandDecalNormal.tif",
+    "target": "Content/Textures/Effects/SandDecalNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/SparkParticle.tif",
+    "target": "Content/Textures/Effects/SparkParticle.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/StoneAlbedo.tif",
+    "target": "Content/Textures/Effects/StoneAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/StoneNormal.tif",
+    "target": "Content/Textures/Effects/StoneNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/StreamNormal.tif",
+    "target": "Content/Textures/Effects/StreamNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/TinyStonesNormals.tif",
+    "target": "Content/Textures/Effects/TinyStonesNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/WoodAlbedo.tif",
+    "target": "Content/Textures/Effects/WoodAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/WoodBulletHoleAlbedo.tif",
+    "target": "Content/Textures/Effects/WoodBulletHoleAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/WoodBulletHoleDepth.tif",
+    "target": "Content/Textures/Effects/WoodBulletHoleDepth.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/WoodBulletHoleNormal.tif",
+    "target": "Content/Textures/Effects/WoodBulletHoleNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/WoodNormals.tif",
+    "target": "Content/Textures/Effects/WoodNormals.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/WoodOcclusion.tif",
+    "target": "Content/Textures/Effects/WoodOcclusion.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/woodSplintersAlbedo.tif",
+    "target": "Content/Textures/Effects/woodSplintersAlbedo.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/woodSplintersNormal.tif",
+    "target": "Content/Textures/Effects/woodSplintersNormal.tif",
+    "type": "texture",
+    "format": "tif",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/DustPuffSmallParticleSheet.png",
+    "target": "Content/Textures/Effects/DustPuffSmallParticleSheet.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "weapon_effects"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/ParticlePack/EffectExamples/Weapon Effects/Textures/TinyStones.png",
+    "target": "Content/Textures/Effects/TinyStones.png",
+    "type": "texture",
+    "format": "png",
+    "notes": "skipped - identical duplicate already present"
+  },
+  {
+    "source": "Assets/GameAssets/CustomAudio/ExplosionSFX.wav",
+    "target": "Content/Audio/SFX/ExplosionSFX.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Custom SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-01.wav",
+    "target": "Content/Audio/SFX/DM-CGS-01.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-02.wav",
+    "target": "Content/Audio/SFX/DM-CGS-02.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-03.wav",
+    "target": "Content/Audio/SFX/DM-CGS-03.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-04.wav",
+    "target": "Content/Audio/SFX/DM-CGS-04.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-05.wav",
+    "target": "Content/Audio/SFX/DM-CGS-05.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-06.wav",
+    "target": "Content/Audio/SFX/DM-CGS-06.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-07.wav",
+    "target": "Content/Audio/SFX/DM-CGS-07.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-08.wav",
+    "target": "Content/Audio/SFX/DM-CGS-08.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-09.wav",
+    "target": "Content/Audio/SFX/DM-CGS-09.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-10.wav",
+    "target": "Content/Audio/SFX/DM-CGS-10.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-11.wav",
+    "target": "Content/Audio/SFX/DM-CGS-11.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-12.wav",
+    "target": "Content/Audio/SFX/DM-CGS-12.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-13.wav",
+    "target": "Content/Audio/SFX/DM-CGS-13.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-14.wav",
+    "target": "Content/Audio/SFX/DM-CGS-14.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-15.wav",
+    "target": "Content/Audio/SFX/DM-CGS-15.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-16.wav",
+    "target": "Content/Audio/SFX/DM-CGS-16.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-17.wav",
+    "target": "Content/Audio/SFX/DM-CGS-17.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-18.wav",
+    "target": "Content/Audio/SFX/DM-CGS-18.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-19.wav",
+    "target": "Content/Audio/SFX/DM-CGS-19.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-20.wav",
+    "target": "Content/Audio/SFX/DM-CGS-20.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-21.wav",
+    "target": "Content/Audio/SFX/DM-CGS-21.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-22.wav",
+    "target": "Content/Audio/SFX/DM-CGS-22.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-23.wav",
+    "target": "Content/Audio/SFX/DM-CGS-23.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-24.wav",
+    "target": "Content/Audio/SFX/DM-CGS-24.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-25.wav",
+    "target": "Content/Audio/SFX/DM-CGS-25.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-26.wav",
+    "target": "Content/Audio/SFX/DM-CGS-26.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-27.wav",
+    "target": "Content/Audio/SFX/DM-CGS-27.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-28.wav",
+    "target": "Content/Audio/SFX/DM-CGS-28.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-29.wav",
+    "target": "Content/Audio/SFX/DM-CGS-29.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-30.wav",
+    "target": "Content/Audio/SFX/DM-CGS-30.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-31.wav",
+    "target": "Content/Audio/SFX/DM-CGS-31.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-32.wav",
+    "target": "Content/Audio/SFX/DM-CGS-32.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-33.wav",
+    "target": "Content/Audio/SFX/DM-CGS-33.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-34.wav",
+    "target": "Content/Audio/SFX/DM-CGS-34.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-35.wav",
+    "target": "Content/Audio/SFX/DM-CGS-35.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-36.wav",
+    "target": "Content/Audio/SFX/DM-CGS-36.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-37.wav",
+    "target": "Content/Audio/SFX/DM-CGS-37.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-38.wav",
+    "target": "Content/Audio/SFX/DM-CGS-38.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-39.wav",
+    "target": "Content/Audio/SFX/DM-CGS-39.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-40.wav",
+    "target": "Content/Audio/SFX/DM-CGS-40.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-41.wav",
+    "target": "Content/Audio/SFX/DM-CGS-41.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-42.wav",
+    "target": "Content/Audio/SFX/DM-CGS-42.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-43.wav",
+    "target": "Content/Audio/SFX/DM-CGS-43.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-44.wav",
+    "target": "Content/Audio/SFX/DM-CGS-44.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-45.wav",
+    "target": "Content/Audio/SFX/DM-CGS-45.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-46.wav",
+    "target": "Content/Audio/SFX/DM-CGS-46.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-47.wav",
+    "target": "Content/Audio/SFX/DM-CGS-47.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-48.wav",
+    "target": "Content/Audio/SFX/DM-CGS-48.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-49.wav",
+    "target": "Content/Audio/SFX/DM-CGS-49.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/GameAssets/UnityAssets/CasualGameSounds/DM-CGS-50.wav",
+    "target": "Content/Audio/SFX/DM-CGS-50.wav",
+    "type": "audio",
+    "format": "wav",
+    "notes": "Casual game SFX"
+  },
+  {
+    "source": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+    "target": "Content/Fonts/LiberationSans.ttf",
+    "type": "font",
+    "format": "ttf",
+    "notes": "TextMesh Pro font"
+  },
+  {
+    "source": "Assets/GameAssets/Materials/PixelifySans-VariableFont_wght.ttf",
+    "target": "Content/Fonts/PixelifySans-VariableFont_wght.ttf",
+    "type": "font",
+    "format": "ttf",
+    "notes": "PixelifySans game font"
+  }
+]

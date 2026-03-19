@@ -1,0 +1,2921 @@
+{
+  "success": [
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture.fbx",
+      "target": "/Game/Meshes/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Asteroid\\Torus.fbx",
+      "target": "/Game/Meshes/Asteroid/Torus",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\egipt.FBX",
+      "target": "/Game/Meshes/Planets/egipt",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\forest.FBX",
+      "target": "/Game/Meshes/Planets/forest",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\havay.FBX",
+      "target": "/Game/Meshes/Planets/havay",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\ice.FBX",
+      "target": "/Game/Meshes/Planets/ice",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\ice_gray.FBX",
+      "target": "/Game/Meshes/Planets/ice_gray",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\orange_planet.FBX",
+      "target": "/Game/Meshes/Planets/orange_planet",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\pine.FBX",
+      "target": "/Game/Meshes/Planets/pine",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\skysphere.FBX",
+      "target": "/Game/Meshes/Planets/skysphere",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\GG-0001.obj",
+      "target": "/Game/Meshes/PixelPlanets/GG-0001",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\GG-0002.obj",
+      "target": "/Game/Meshes/PixelPlanets/GG-0002",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\NL-0001.obj",
+      "target": "/Game/Meshes/PixelPlanets/NL-0001",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\RP-0002.obj",
+      "target": "/Game/Meshes/PixelPlanets/RP-0002",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0002.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0002",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0003.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0003",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0005.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0005",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0006.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0006",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0009.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0009",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_01.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_01",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_02.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_02",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_03.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_03",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_04.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_04",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_05.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_05",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Beamer.obj",
+      "target": "/Game/Meshes/Ships/Beamer",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Cutter.obj",
+      "target": "/Game/Meshes/Ships/Cutter",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Scout.obj",
+      "target": "/Game/Meshes/Ships/Scout",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Skimmer.obj",
+      "target": "/Game/Meshes/Ships/Skimmer",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Swirler.obj",
+      "target": "/Game/Meshes/Ships/Swirler",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\The Ram.obj",
+      "target": "/Game/Meshes/Ships/The_Ram",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Tri-Shot.obj",
+      "target": "/Game/Meshes/Ships/Tri-Shot",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\V-Shooter.obj",
+      "target": "/Game/Meshes/Ships/V-Shooter",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Explosives\\ExplosivesPackage.fbx",
+      "target": "/Game/Meshes/Explosives/ExplosivesPackage",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Shield\\Shield.FBX",
+      "target": "/Game/Meshes/Shield/Shield",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\AreaLine.fbx",
+      "target": "/Game/Meshes/Environment/AreaLine",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\CornerWall.fbx",
+      "target": "/Game/Meshes/Environment/CornerWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\EndWall.fbx",
+      "target": "/Game/Meshes/Environment/EndWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorLong.fbx",
+      "target": "/Game/Meshes/Environment/FloorLong",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorMiddle.fbx",
+      "target": "/Game/Meshes/Environment/FloorMiddle",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorShort.fbx",
+      "target": "/Game/Meshes/Environment/FloorShort",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorTiny.fbx",
+      "target": "/Game/Meshes/Environment/FloorTiny",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\LongOverhangWall.fbx",
+      "target": "/Game/Meshes/Environment/LongOverhangWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\Railing.fbx",
+      "target": "/Game/Meshes/Environment/Railing",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\SideWall.fbx",
+      "target": "/Game/Meshes/Environment/SideWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\SmallLight.fbx",
+      "target": "/Game/Meshes/Environment/SmallLight",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\Stairs.fbx",
+      "target": "/Game/Meshes/Environment/Stairs",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\Step.fbx",
+      "target": "/Game/Meshes/Environment/Step",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\@EllenIdle.fbx",
+      "target": "/Game/Meshes/Effects/@EllenIdle",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\Candle.fbx",
+      "target": "/Game/Meshes/Effects/Candle",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\DropSplash.fbx",
+      "target": "/Game/Meshes/Effects/DropSplash",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\Ellen.fbx",
+      "target": "/Game/Meshes/Effects/Ellen",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\FireFly.fbx",
+      "target": "/Game/Meshes/Effects/FireFly",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\Flakes.fbx",
+      "target": "/Game/Meshes/Effects/Flakes",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\IceLance.FBX",
+      "target": "/Game/Meshes/Effects/IceLance",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\IceShard.FBX",
+      "target": "/Game/Meshes/Effects/IceShard",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\RockDebris.FBX",
+      "target": "/Game/Meshes/Effects/RockDebris",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\RockSpike.FBX",
+      "target": "/Game/Meshes/Effects/RockSpike",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture_metallic.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_metallic",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture_normal.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture_roughness.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_roughness",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Planets\\color_webgl.png",
+      "target": "/Game/Textures/Planets/color_webgl",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Planets\\stars.png",
+      "target": "/Game/Textures/Planets/stars",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\GG-0001.png",
+      "target": "/Game/Textures/PixelPlanets/GG-0001",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\GG-0002.png",
+      "target": "/Game/Textures/PixelPlanets/GG-0002",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\NL-0001.png",
+      "target": "/Game/Textures/PixelPlanets/NL-0001",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\RP-0002.png",
+      "target": "/Game/Textures/PixelPlanets/RP-0002",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0002.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0002",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0003.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0003",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0005.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0005",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0006.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0006",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0009.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0009",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Rocks\\T_Rocks_01_Base.png",
+      "target": "/Game/Textures/Rocks/T_Rocks_01_Base",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Rocks\\T_Rocks_01_Normal.png",
+      "target": "/Game/Textures/Rocks/T_Rocks_01_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_back.png",
+      "target": "/Game/Textures/Ships/1_back",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_down.png",
+      "target": "/Game/Textures/Ships/1_down",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_front.png",
+      "target": "/Game/Textures/Ships/1_front",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_left.png",
+      "target": "/Game/Textures/Ships/1_left",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_right.png",
+      "target": "/Game/Textures/Ships/1_right",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_up.png",
+      "target": "/Game/Textures/Ships/1_up",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\ModelTexture.png",
+      "target": "/Game/Textures/Ships/ModelTexture",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesDiffuse.png",
+      "target": "/Game/Textures/Explosives/ExplosivesDiffuse",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesNormals.png",
+      "target": "/Game/Textures/Explosives/ExplosivesNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesSpecular.png",
+      "target": "/Game/Textures/Explosives/ExplosivesSpecular",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesSpecularDiffuse.tga",
+      "target": "/Game/Textures/Explosives/ExplosivesSpecularDiffuse",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Shield\\Shield_Bump.png",
+      "target": "/Game/Textures/Shield/Shield_Bump",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Shield\\Shield_Diffuse.png",
+      "target": "/Game/Textures/Shield/Shield_Diffuse",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Shield\\Shield_Specular.png",
+      "target": "/Game/Textures/Shield/Shield_Specular",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_back.exr",
+      "target": "/Game/Textures/BlackHole/1sky_back",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_down.exr",
+      "target": "/Game/Textures/BlackHole/1sky_down",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_front.exr",
+      "target": "/Game/Textures/BlackHole/1sky_front",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_left.exr",
+      "target": "/Game/Textures/BlackHole/1sky_left",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_right.exr",
+      "target": "/Game/Textures/BlackHole/1sky_right",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_up.exr",
+      "target": "/Game/Textures/BlackHole/1sky_up",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\Blac_holeBLB.png",
+      "target": "/Game/Textures/BlackHole/Blac_holeBLB",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Skybox\\dario-bronnimann-hNQwIirOseE-unsplash.jpg",
+      "target": "/Game/Textures/Skybox/dario-bronnimann-hNQwIirOseE-unsplash",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleMetalThroughAlbedo.tif",
+      "target": "/Game/Textures/Effects/BulletHoleMetalThroughAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleMetalThroughNormal.tif",
+      "target": "/Game/Textures/Effects/BulletHoleMetalThroughNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleRockAlbedo.tif",
+      "target": "/Game/Textures/Effects/BulletHoleRockAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleRockHeight.tif",
+      "target": "/Game/Textures/Effects/BulletHoleRockHeight",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleRockNormal.tif",
+      "target": "/Game/Textures/Effects/BulletHoleRockNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\CandleFlame.tif",
+      "target": "/Game/Textures/Effects/CandleFlame",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Clouds01.tif",
+      "target": "/Game/Textures/Effects/Clouds01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Clouds02.png",
+      "target": "/Game/Textures/Effects/Clouds02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_Albedo.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_AmbientOcclusion.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_AmbientOcclusion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_MetallicSmooth.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_MetallicSmooth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_Normal.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_Albedo.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_AmbientOcclusion.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_AmbientOcclusion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_MetallicSmooth.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_MetallicSmooth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_normal.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Debris.png",
+      "target": "/Game/Textures/Effects/Debris",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DissolveChunks.tif",
+      "target": "/Game/Textures/Effects/DissolveChunks",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DustMote.png",
+      "target": "/Game/Textures/Effects/DustMote",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DustPuffSmall.png",
+      "target": "/Game/Textures/Effects/DustPuffSmall",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DustPuffSmallParticleSheet.png",
+      "target": "/Game/Textures/Effects/DustPuffSmallParticleSheet",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EarthCrackAlbedo.tif",
+      "target": "/Game/Textures/Effects/EarthCrackAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EarthCrackEmissive.tif",
+      "target": "/Game/Textures/Effects/EarthCrackEmissive",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EarthCrackNormal.tif",
+      "target": "/Game/Textures/Effects/EarthCrackNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EnergyEffect.tif",
+      "target": "/Game/Textures/Effects/EnergyEffect",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Explosion.tif",
+      "target": "/Game/Textures/Effects/Explosion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ExplosionEmission.tif",
+      "target": "/Game/Textures/Effects/ExplosionEmission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Fireball.tif",
+      "target": "/Game/Textures/Effects/Fireball",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireBallEmission.tif",
+      "target": "/Game/Textures/Effects/FireBallEmission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireBallEmission_magic_effects.tif",
+      "target": "/Game/Textures/Effects/FireBallEmission_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireExplosion.tif",
+      "target": "/Game/Textures/Effects/FireExplosion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireFlyAlbedo.tif",
+      "target": "/Game/Textures/Effects/FireFlyAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireFlyEmission.tif",
+      "target": "/Game/Textures/Effects/FireFlyEmission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireFlyWings.png",
+      "target": "/Game/Textures/Effects/FireFlyWings",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame01.tif",
+      "target": "/Game/Textures/Effects/Flame01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame02.tif",
+      "target": "/Game/Textures/Effects/Flame02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame03.tif",
+      "target": "/Game/Textures/Effects/Flame03",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame04.tif",
+      "target": "/Game/Textures/Effects/Flame04",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FlameRoundGreyParticleSheet.tif",
+      "target": "/Game/Textures/Effects/FlameRoundGreyParticleSheet",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshBulletHoleAlbedo.tif",
+      "target": "/Game/Textures/Effects/FleshBulletHoleAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshBulletHoleHeight.tif",
+      "target": "/Game/Textures/Effects/FleshBulletHoleHeight",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshBulletHoleNormal.tif",
+      "target": "/Game/Textures/Effects/FleshBulletHoleNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshNormals.tif",
+      "target": "/Game/Textures/Effects/FleshNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopDropAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopDropAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopDropNormals.tif",
+      "target": "/Game/Textures/Effects/GoopDropNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopPoolAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopPoolAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopPoolNormals.tif",
+      "target": "/Game/Textures/Effects/GoopPoolNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopSprayAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayAlbedo_weapon_effects.tif",
+      "target": "/Game/Textures/Effects/GoopSprayAlbedo_weapon_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayNormal.tif",
+      "target": "/Game/Textures/Effects/GoopSprayNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayNormals.tif",
+      "target": "/Game/Textures/Effects/GoopSprayNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopStreakAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopStreakAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopStreakNormal.tif",
+      "target": "/Game/Textures/Effects/GoopStreakNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopStreamAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopStreamAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\HexagonPattern_Albedo.tif",
+      "target": "/Game/Textures/Effects/HexagonPattern_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\HexagonPattern_Normal.tif",
+      "target": "/Game/Textures/Effects/HexagonPattern_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\HexagonPattern_Opt.tif",
+      "target": "/Game/Textures/Effects/HexagonPattern_Opt",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\IceCurvature.tif",
+      "target": "/Game/Textures/Effects/IceCurvature",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\IceGrey.png",
+      "target": "/Game/Textures/Effects/IceGrey",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\IceNormals.tif",
+      "target": "/Game/Textures/Effects/IceNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ImpactSplashParticle.tif",
+      "target": "/Game/Textures/Effects/ImpactSplashParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\LargeFlame01.tif",
+      "target": "/Game/Textures/Effects/LargeFlame01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\LargeFlame02.tif",
+      "target": "/Game/Textures/Effects/LargeFlame02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Lightning.tif",
+      "target": "/Game/Textures/Effects/Lightning",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\LightningTrail.tif",
+      "target": "/Game/Textures/Effects/LightningTrail",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MediumFlame01.tif",
+      "target": "/Game/Textures/Effects/MediumFlame01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MediumFlame01Emission.tif",
+      "target": "/Game/Textures/Effects/MediumFlame01Emission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MediumFlame03.tif",
+      "target": "/Game/Textures/Effects/MediumFlame03",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MedumFlame02.tif",
+      "target": "/Game/Textures/Effects/MedumFlame02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MetalTrim_Albedo.tif",
+      "target": "/Game/Textures/Effects/MetalTrim_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MetalTrim_MetallicSmooth.tif",
+      "target": "/Game/Textures/Effects/MetalTrim_MetallicSmooth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MetalTrim_Normal.tif",
+      "target": "/Game/Textures/Effects/MetalTrim_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MuzzleFlashFront.tif",
+      "target": "/Game/Textures/Effects/MuzzleFlashFront",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\noise.tif",
+      "target": "/Game/Textures/Effects/noise",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\PaintLines_Albedo.tif",
+      "target": "/Game/Textures/Effects/PaintLines_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\PaintLines_normal.tif",
+      "target": "/Game/Textures/Effects/PaintLines_normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ramp01.png",
+      "target": "/Game/Textures/Effects/ramp01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp01_magic_effects.png",
+      "target": "/Game/Textures/Effects/Ramp01_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp01_misc_effects.png",
+      "target": "/Game/Textures/Effects/Ramp01_misc_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp02.png",
+      "target": "/Game/Textures/Effects/Ramp02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp02_magic_effects.png",
+      "target": "/Game/Textures/Effects/Ramp02_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp03.png",
+      "target": "/Game/Textures/Effects/Ramp03",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp03_magic_effects.png",
+      "target": "/Game/Textures/Effects/Ramp03_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RippleAlbedo.png",
+      "target": "/Game/Textures/Effects/RippleAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RippleNormal.tif",
+      "target": "/Game/Textures/Effects/RippleNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RockNormal.tga",
+      "target": "/Game/Textures/Effects/RockNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RocksAlbedo.tga",
+      "target": "/Game/Textures/Effects/RocksAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RocksAlbedoEmissive.tif",
+      "target": "/Game/Textures/Effects/RocksAlbedoEmissive",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RocksSpecGloss.tga",
+      "target": "/Game/Textures/Effects/RocksSpecGloss",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RoundSoftParticle.tif",
+      "target": "/Game/Textures/Effects/RoundSoftParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SandDecalAlbedo.tif",
+      "target": "/Game/Textures/Effects/SandDecalAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SandDecalNormal.tif",
+      "target": "/Game/Textures/Effects/SandDecalNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\shockwave.tif",
+      "target": "/Game/Textures/Effects/shockwave",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokeLoop01.tif",
+      "target": "/Game/Textures/Effects/SmokeLoop01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokeLoop02.tif",
+      "target": "/Game/Textures/Effects/SmokeLoop02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff.png",
+      "target": "/Game/Textures/Effects/SmokePuff",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff01.tif",
+      "target": "/Game/Textures/Effects/SmokePuff01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff02.png",
+      "target": "/Game/Textures/Effects/SmokePuff02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuffNormal.tif",
+      "target": "/Game/Textures/Effects/SmokePuffNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff_misc_effects.png",
+      "target": "/Game/Textures/Effects/SmokePuff_misc_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff_smoke_steam.png",
+      "target": "/Game/Textures/Effects/SmokePuff_smoke_steam",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokeySteam.tif",
+      "target": "/Game/Textures/Effects/SmokeySteam",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SparkParticle.tif",
+      "target": "/Game/Textures/Effects/SparkParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SphereAlbedo.tif",
+      "target": "/Game/Textures/Effects/SphereAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SphereNormal.tif",
+      "target": "/Game/Textures/Effects/SphereNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashAlbedo.tif",
+      "target": "/Game/Textures/Effects/SplashAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashDropAlbedo.tif",
+      "target": "/Game/Textures/Effects/SplashDropAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashDropNormal.tif",
+      "target": "/Game/Textures/Effects/SplashDropNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashNormal.tif",
+      "target": "/Game/Textures/Effects/SplashNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplatAlbedo.tif",
+      "target": "/Game/Textures/Effects/SplatAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplatNormal.tif",
+      "target": "/Game/Textures/Effects/SplatNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\StoneAlbedo.tif",
+      "target": "/Game/Textures/Effects/StoneAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\StoneNormal.tif",
+      "target": "/Game/Textures/Effects/StoneNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\StreamNormal.tif",
+      "target": "/Game/Textures/Effects/StreamNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Stripes.png",
+      "target": "/Game/Textures/Effects/Stripes",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\TinyFlame.tif",
+      "target": "/Game/Textures/Effects/TinyFlame",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\TinyStones.png",
+      "target": "/Game/Textures/Effects/TinyStones",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\TinyStonesNormals.tif",
+      "target": "/Game/Textures/Effects/TinyStonesNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Twinkle.png",
+      "target": "/Game/Textures/Effects/Twinkle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterDropParticle.tif",
+      "target": "/Game/Textures/Effects/WaterDropParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterfallDropTexture.tif",
+      "target": "/Game/Textures/Effects/WaterfallDropTexture",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterMistSoftParticle.tif",
+      "target": "/Game/Textures/Effects/WaterMistSoftParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterNormal.tif",
+      "target": "/Game/Textures/Effects/WaterNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterRippleEdgeParticle.tif",
+      "target": "/Game/Textures/Effects/WaterRippleEdgeParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterRipplesParticle.tif",
+      "target": "/Game/Textures/Effects/WaterRipplesParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\wispySmoke.tif",
+      "target": "/Game/Textures/Effects/wispySmoke",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WispySmokeNormal.tif",
+      "target": "/Game/Textures/Effects/WispySmokeNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodAlbedo.tif",
+      "target": "/Game/Textures/Effects/WoodAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodBulletHoleAlbedo.tif",
+      "target": "/Game/Textures/Effects/WoodBulletHoleAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodBulletHoleDepth.tif",
+      "target": "/Game/Textures/Effects/WoodBulletHoleDepth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodBulletHoleNormal.tif",
+      "target": "/Game/Textures/Effects/WoodBulletHoleNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodNormals.tif",
+      "target": "/Game/Textures/Effects/WoodNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodOcclusion.tif",
+      "target": "/Game/Textures/Effects/WoodOcclusion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\woodSplintersAlbedo.tif",
+      "target": "/Game/Textures/Effects/woodSplintersAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\woodSplintersNormal.tif",
+      "target": "/Game/Textures/Effects/woodSplintersNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/UI\\Refresh.png",
+      "target": "/Game/Textures/UI/Refresh",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-01.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_01",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-02.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_02",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-03.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_03",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-04.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_04",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-05.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_05",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-06.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_06",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-07.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_07",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-08.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_08",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-09.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_09",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-10.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_10",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-11.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_11",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-12.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_12",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-13.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_13",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-14.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_14",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-15.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_15",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-16.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_16",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-17.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_17",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-18.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_18",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-19.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_19",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-20.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_20",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-21.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_21",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-22.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_22",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-23.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_23",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-24.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_24",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-25.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_25",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-26.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_26",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-27.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_27",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-28.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_28",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-29.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_29",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-30.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_30",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-31.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_31",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-32.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_32",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-33.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_33",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-34.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_34",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-35.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_35",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-36.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_36",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-37.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_37",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-38.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_38",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-39.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_39",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-40.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_40",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-41.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_41",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-42.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_42",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-43.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_43",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-44.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_44",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-45.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_45",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-46.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_46",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-47.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_47",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-48.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_48",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-49.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_49",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-50.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_50",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\ExplosionSFX.wav",
+      "target": "/Game/Audio/SFX/ExplosionSFX",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Fonts\\LiberationSans.ttf",
+      "target": "/Game/Fonts/LiberationSans",
+      "type": "Font"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Fonts\\PixelifySans-VariableFont_wght.ttf",
+      "target": "/Game/Fonts/PixelifySans-VariableFont_wght",
+      "type": "Font"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/Asteroid/M_Asteroid",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/Rocks/M_StylizedRock",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/Shield/M_Shield",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/Explosives/M_Explosives",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_GG_0001",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_GG_0002",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_NL_0001",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_RP_0002",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_SE_0002",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_SE_0003",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_SE_0005",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_SE_0006",
+      "type": "Material"
+    },
+    {
+      "source": "generated",
+      "target": "/Game/Materials/PixelPlanets/M_SE_0009",
+      "type": "Material"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture.fbx",
+      "target": "/Game/Meshes/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Asteroid\\Torus.fbx",
+      "target": "/Game/Meshes/Asteroid/Torus",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\egipt.FBX",
+      "target": "/Game/Meshes/Planets/egipt",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\forest.FBX",
+      "target": "/Game/Meshes/Planets/forest",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\havay.FBX",
+      "target": "/Game/Meshes/Planets/havay",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\ice.FBX",
+      "target": "/Game/Meshes/Planets/ice",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\ice_gray.FBX",
+      "target": "/Game/Meshes/Planets/ice_gray",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\orange_planet.FBX",
+      "target": "/Game/Meshes/Planets/orange_planet",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\pine.FBX",
+      "target": "/Game/Meshes/Planets/pine",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Planets\\skysphere.FBX",
+      "target": "/Game/Meshes/Planets/skysphere",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\GG-0001.obj",
+      "target": "/Game/Meshes/PixelPlanets/GG-0001",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\GG-0002.obj",
+      "target": "/Game/Meshes/PixelPlanets/GG-0002",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\NL-0001.obj",
+      "target": "/Game/Meshes/PixelPlanets/NL-0001",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\RP-0002.obj",
+      "target": "/Game/Meshes/PixelPlanets/RP-0002",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0002.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0002",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0003.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0003",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0005.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0005",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0006.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0006",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/PixelPlanets\\SE-0009.obj",
+      "target": "/Game/Meshes/PixelPlanets/SE-0009",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_01.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_01",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_02.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_02",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_03.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_03",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_04.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_04",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Rocks\\SM_Rocks_05.fbx",
+      "target": "/Game/Meshes/Rocks/SM_Rocks_05",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Beamer.obj",
+      "target": "/Game/Meshes/Ships/Beamer",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Cutter.obj",
+      "target": "/Game/Meshes/Ships/Cutter",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Scout.obj",
+      "target": "/Game/Meshes/Ships/Scout",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Skimmer.obj",
+      "target": "/Game/Meshes/Ships/Skimmer",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Swirler.obj",
+      "target": "/Game/Meshes/Ships/Swirler",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\The Ram.obj",
+      "target": "/Game/Meshes/Ships/The_Ram",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\Tri-Shot.obj",
+      "target": "/Game/Meshes/Ships/Tri-Shot",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Ships\\V-Shooter.obj",
+      "target": "/Game/Meshes/Ships/V-Shooter",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Explosives\\ExplosivesPackage.fbx",
+      "target": "/Game/Meshes/Explosives/ExplosivesPackage",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Shield\\Shield.FBX",
+      "target": "/Game/Meshes/Shield/Shield",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\AreaLine.fbx",
+      "target": "/Game/Meshes/Environment/AreaLine",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\CornerWall.fbx",
+      "target": "/Game/Meshes/Environment/CornerWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\EndWall.fbx",
+      "target": "/Game/Meshes/Environment/EndWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorLong.fbx",
+      "target": "/Game/Meshes/Environment/FloorLong",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorMiddle.fbx",
+      "target": "/Game/Meshes/Environment/FloorMiddle",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorShort.fbx",
+      "target": "/Game/Meshes/Environment/FloorShort",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\FloorTiny.fbx",
+      "target": "/Game/Meshes/Environment/FloorTiny",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\LongOverhangWall.fbx",
+      "target": "/Game/Meshes/Environment/LongOverhangWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\Railing.fbx",
+      "target": "/Game/Meshes/Environment/Railing",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\SideWall.fbx",
+      "target": "/Game/Meshes/Environment/SideWall",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\SmallLight.fbx",
+      "target": "/Game/Meshes/Environment/SmallLight",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\Stairs.fbx",
+      "target": "/Game/Meshes/Environment/Stairs",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Environment\\Step.fbx",
+      "target": "/Game/Meshes/Environment/Step",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\@EllenIdle.fbx",
+      "target": "/Game/Meshes/Effects/@EllenIdle",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\Candle.fbx",
+      "target": "/Game/Meshes/Effects/Candle",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\DropSplash.fbx",
+      "target": "/Game/Meshes/Effects/DropSplash",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\Ellen.fbx",
+      "target": "/Game/Meshes/Effects/Ellen",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\FireFly.fbx",
+      "target": "/Game/Meshes/Effects/FireFly",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\Flakes.fbx",
+      "target": "/Game/Meshes/Effects/Flakes",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\IceLance.FBX",
+      "target": "/Game/Meshes/Effects/IceLance",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\IceShard.FBX",
+      "target": "/Game/Meshes/Effects/IceShard",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\RockDebris.FBX",
+      "target": "/Game/Meshes/Effects/RockDebris",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Meshes/Effects\\RockSpike.FBX",
+      "target": "/Game/Meshes/Effects/RockSpike",
+      "type": "StaticMesh"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture_metallic.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_metallic",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture_normal.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Asteroid\\Meshy_AI_Asteroid_Voyager_0106092234_texture_roughness.png",
+      "target": "/Game/Textures/Asteroid/Meshy_AI_Asteroid_Voyager_0106092234_texture_roughness",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Planets\\color_webgl.png",
+      "target": "/Game/Textures/Planets/color_webgl",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Planets\\stars.png",
+      "target": "/Game/Textures/Planets/stars",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\GG-0001.png",
+      "target": "/Game/Textures/PixelPlanets/GG-0001",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\GG-0002.png",
+      "target": "/Game/Textures/PixelPlanets/GG-0002",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\NL-0001.png",
+      "target": "/Game/Textures/PixelPlanets/NL-0001",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\RP-0002.png",
+      "target": "/Game/Textures/PixelPlanets/RP-0002",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0002.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0002",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0003.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0003",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0005.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0005",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0006.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0006",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/PixelPlanets\\SE-0009.png",
+      "target": "/Game/Textures/PixelPlanets/SE-0009",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Rocks\\T_Rocks_01_Base.png",
+      "target": "/Game/Textures/Rocks/T_Rocks_01_Base",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Rocks\\T_Rocks_01_Normal.png",
+      "target": "/Game/Textures/Rocks/T_Rocks_01_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_back.png",
+      "target": "/Game/Textures/Ships/1_back",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_down.png",
+      "target": "/Game/Textures/Ships/1_down",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_front.png",
+      "target": "/Game/Textures/Ships/1_front",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_left.png",
+      "target": "/Game/Textures/Ships/1_left",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_right.png",
+      "target": "/Game/Textures/Ships/1_right",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\1_up.png",
+      "target": "/Game/Textures/Ships/1_up",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Ships\\ModelTexture.png",
+      "target": "/Game/Textures/Ships/ModelTexture",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesDiffuse.png",
+      "target": "/Game/Textures/Explosives/ExplosivesDiffuse",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesNormals.png",
+      "target": "/Game/Textures/Explosives/ExplosivesNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesSpecular.png",
+      "target": "/Game/Textures/Explosives/ExplosivesSpecular",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Explosives\\ExplosivesSpecularDiffuse.tga",
+      "target": "/Game/Textures/Explosives/ExplosivesSpecularDiffuse",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Shield\\Shield_Bump.png",
+      "target": "/Game/Textures/Shield/Shield_Bump",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Shield\\Shield_Diffuse.png",
+      "target": "/Game/Textures/Shield/Shield_Diffuse",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Shield\\Shield_Specular.png",
+      "target": "/Game/Textures/Shield/Shield_Specular",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_back.exr",
+      "target": "/Game/Textures/BlackHole/1sky_back",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_down.exr",
+      "target": "/Game/Textures/BlackHole/1sky_down",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_front.exr",
+      "target": "/Game/Textures/BlackHole/1sky_front",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_left.exr",
+      "target": "/Game/Textures/BlackHole/1sky_left",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_right.exr",
+      "target": "/Game/Textures/BlackHole/1sky_right",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\1sky_up.exr",
+      "target": "/Game/Textures/BlackHole/1sky_up",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/BlackHole\\Blac_holeBLB.png",
+      "target": "/Game/Textures/BlackHole/Blac_holeBLB",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Skybox\\dario-bronnimann-hNQwIirOseE-unsplash.jpg",
+      "target": "/Game/Textures/Skybox/dario-bronnimann-hNQwIirOseE-unsplash",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleMetalThroughAlbedo.tif",
+      "target": "/Game/Textures/Effects/BulletHoleMetalThroughAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleMetalThroughNormal.tif",
+      "target": "/Game/Textures/Effects/BulletHoleMetalThroughNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleRockAlbedo.tif",
+      "target": "/Game/Textures/Effects/BulletHoleRockAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleRockHeight.tif",
+      "target": "/Game/Textures/Effects/BulletHoleRockHeight",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\BulletHoleRockNormal.tif",
+      "target": "/Game/Textures/Effects/BulletHoleRockNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\CandleFlame.tif",
+      "target": "/Game/Textures/Effects/CandleFlame",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Clouds01.tif",
+      "target": "/Game/Textures/Effects/Clouds01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Clouds02.png",
+      "target": "/Game/Textures/Effects/Clouds02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_Albedo.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_AmbientOcclusion.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_AmbientOcclusion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_MetallicSmooth.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_MetallicSmooth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteFloor_Normal.tif",
+      "target": "/Game/Textures/Effects/ConcreteFloor_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_Albedo.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_AmbientOcclusion.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_AmbientOcclusion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_MetallicSmooth.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_MetallicSmooth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ConcreteWall_normal.tif",
+      "target": "/Game/Textures/Effects/ConcreteWall_normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Debris.png",
+      "target": "/Game/Textures/Effects/Debris",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DissolveChunks.tif",
+      "target": "/Game/Textures/Effects/DissolveChunks",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DustMote.png",
+      "target": "/Game/Textures/Effects/DustMote",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DustPuffSmall.png",
+      "target": "/Game/Textures/Effects/DustPuffSmall",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\DustPuffSmallParticleSheet.png",
+      "target": "/Game/Textures/Effects/DustPuffSmallParticleSheet",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EarthCrackAlbedo.tif",
+      "target": "/Game/Textures/Effects/EarthCrackAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EarthCrackEmissive.tif",
+      "target": "/Game/Textures/Effects/EarthCrackEmissive",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EarthCrackNormal.tif",
+      "target": "/Game/Textures/Effects/EarthCrackNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\EnergyEffect.tif",
+      "target": "/Game/Textures/Effects/EnergyEffect",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Explosion.tif",
+      "target": "/Game/Textures/Effects/Explosion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ExplosionEmission.tif",
+      "target": "/Game/Textures/Effects/ExplosionEmission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Fireball.tif",
+      "target": "/Game/Textures/Effects/Fireball",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireBallEmission.tif",
+      "target": "/Game/Textures/Effects/FireBallEmission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireBallEmission_magic_effects.tif",
+      "target": "/Game/Textures/Effects/FireBallEmission_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireExplosion.tif",
+      "target": "/Game/Textures/Effects/FireExplosion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireFlyAlbedo.tif",
+      "target": "/Game/Textures/Effects/FireFlyAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireFlyEmission.tif",
+      "target": "/Game/Textures/Effects/FireFlyEmission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FireFlyWings.png",
+      "target": "/Game/Textures/Effects/FireFlyWings",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame01.tif",
+      "target": "/Game/Textures/Effects/Flame01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame02.tif",
+      "target": "/Game/Textures/Effects/Flame02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame03.tif",
+      "target": "/Game/Textures/Effects/Flame03",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Flame04.tif",
+      "target": "/Game/Textures/Effects/Flame04",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FlameRoundGreyParticleSheet.tif",
+      "target": "/Game/Textures/Effects/FlameRoundGreyParticleSheet",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshBulletHoleAlbedo.tif",
+      "target": "/Game/Textures/Effects/FleshBulletHoleAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshBulletHoleHeight.tif",
+      "target": "/Game/Textures/Effects/FleshBulletHoleHeight",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshBulletHoleNormal.tif",
+      "target": "/Game/Textures/Effects/FleshBulletHoleNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\FleshNormals.tif",
+      "target": "/Game/Textures/Effects/FleshNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopDropAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopDropAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopDropNormals.tif",
+      "target": "/Game/Textures/Effects/GoopDropNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopPoolAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopPoolAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopPoolNormals.tif",
+      "target": "/Game/Textures/Effects/GoopPoolNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopSprayAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayAlbedo_weapon_effects.tif",
+      "target": "/Game/Textures/Effects/GoopSprayAlbedo_weapon_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayNormal.tif",
+      "target": "/Game/Textures/Effects/GoopSprayNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopSprayNormals.tif",
+      "target": "/Game/Textures/Effects/GoopSprayNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopStreakAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopStreakAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopStreakNormal.tif",
+      "target": "/Game/Textures/Effects/GoopStreakNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\GoopStreamAlbedo.tif",
+      "target": "/Game/Textures/Effects/GoopStreamAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\HexagonPattern_Albedo.tif",
+      "target": "/Game/Textures/Effects/HexagonPattern_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\HexagonPattern_Normal.tif",
+      "target": "/Game/Textures/Effects/HexagonPattern_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\HexagonPattern_Opt.tif",
+      "target": "/Game/Textures/Effects/HexagonPattern_Opt",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\IceCurvature.tif",
+      "target": "/Game/Textures/Effects/IceCurvature",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\IceGrey.png",
+      "target": "/Game/Textures/Effects/IceGrey",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\IceNormals.tif",
+      "target": "/Game/Textures/Effects/IceNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ImpactSplashParticle.tif",
+      "target": "/Game/Textures/Effects/ImpactSplashParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\LargeFlame01.tif",
+      "target": "/Game/Textures/Effects/LargeFlame01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\LargeFlame02.tif",
+      "target": "/Game/Textures/Effects/LargeFlame02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Lightning.tif",
+      "target": "/Game/Textures/Effects/Lightning",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\LightningTrail.tif",
+      "target": "/Game/Textures/Effects/LightningTrail",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MediumFlame01.tif",
+      "target": "/Game/Textures/Effects/MediumFlame01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MediumFlame01Emission.tif",
+      "target": "/Game/Textures/Effects/MediumFlame01Emission",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MediumFlame03.tif",
+      "target": "/Game/Textures/Effects/MediumFlame03",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MedumFlame02.tif",
+      "target": "/Game/Textures/Effects/MedumFlame02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MetalTrim_Albedo.tif",
+      "target": "/Game/Textures/Effects/MetalTrim_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MetalTrim_MetallicSmooth.tif",
+      "target": "/Game/Textures/Effects/MetalTrim_MetallicSmooth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MetalTrim_Normal.tif",
+      "target": "/Game/Textures/Effects/MetalTrim_Normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\MuzzleFlashFront.tif",
+      "target": "/Game/Textures/Effects/MuzzleFlashFront",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\noise.tif",
+      "target": "/Game/Textures/Effects/noise",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\PaintLines_Albedo.tif",
+      "target": "/Game/Textures/Effects/PaintLines_Albedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\PaintLines_normal.tif",
+      "target": "/Game/Textures/Effects/PaintLines_normal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\ramp01.png",
+      "target": "/Game/Textures/Effects/ramp01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp01_magic_effects.png",
+      "target": "/Game/Textures/Effects/Ramp01_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp01_misc_effects.png",
+      "target": "/Game/Textures/Effects/Ramp01_misc_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp02.png",
+      "target": "/Game/Textures/Effects/Ramp02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp02_magic_effects.png",
+      "target": "/Game/Textures/Effects/Ramp02_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp03.png",
+      "target": "/Game/Textures/Effects/Ramp03",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Ramp03_magic_effects.png",
+      "target": "/Game/Textures/Effects/Ramp03_magic_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RippleAlbedo.png",
+      "target": "/Game/Textures/Effects/RippleAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RippleNormal.tif",
+      "target": "/Game/Textures/Effects/RippleNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RockNormal.tga",
+      "target": "/Game/Textures/Effects/RockNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RocksAlbedo.tga",
+      "target": "/Game/Textures/Effects/RocksAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RocksAlbedoEmissive.tif",
+      "target": "/Game/Textures/Effects/RocksAlbedoEmissive",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RocksSpecGloss.tga",
+      "target": "/Game/Textures/Effects/RocksSpecGloss",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\RoundSoftParticle.tif",
+      "target": "/Game/Textures/Effects/RoundSoftParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SandDecalAlbedo.tif",
+      "target": "/Game/Textures/Effects/SandDecalAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SandDecalNormal.tif",
+      "target": "/Game/Textures/Effects/SandDecalNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\shockwave.tif",
+      "target": "/Game/Textures/Effects/shockwave",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokeLoop01.tif",
+      "target": "/Game/Textures/Effects/SmokeLoop01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokeLoop02.tif",
+      "target": "/Game/Textures/Effects/SmokeLoop02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff.png",
+      "target": "/Game/Textures/Effects/SmokePuff",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff01.tif",
+      "target": "/Game/Textures/Effects/SmokePuff01",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff02.png",
+      "target": "/Game/Textures/Effects/SmokePuff02",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuffNormal.tif",
+      "target": "/Game/Textures/Effects/SmokePuffNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff_misc_effects.png",
+      "target": "/Game/Textures/Effects/SmokePuff_misc_effects",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokePuff_smoke_steam.png",
+      "target": "/Game/Textures/Effects/SmokePuff_smoke_steam",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SmokeySteam.tif",
+      "target": "/Game/Textures/Effects/SmokeySteam",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SparkParticle.tif",
+      "target": "/Game/Textures/Effects/SparkParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SphereAlbedo.tif",
+      "target": "/Game/Textures/Effects/SphereAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SphereNormal.tif",
+      "target": "/Game/Textures/Effects/SphereNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashAlbedo.tif",
+      "target": "/Game/Textures/Effects/SplashAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashDropAlbedo.tif",
+      "target": "/Game/Textures/Effects/SplashDropAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashDropNormal.tif",
+      "target": "/Game/Textures/Effects/SplashDropNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplashNormal.tif",
+      "target": "/Game/Textures/Effects/SplashNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplatAlbedo.tif",
+      "target": "/Game/Textures/Effects/SplatAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\SplatNormal.tif",
+      "target": "/Game/Textures/Effects/SplatNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\StoneAlbedo.tif",
+      "target": "/Game/Textures/Effects/StoneAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\StoneNormal.tif",
+      "target": "/Game/Textures/Effects/StoneNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\StreamNormal.tif",
+      "target": "/Game/Textures/Effects/StreamNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Stripes.png",
+      "target": "/Game/Textures/Effects/Stripes",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\TinyFlame.tif",
+      "target": "/Game/Textures/Effects/TinyFlame",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\TinyStones.png",
+      "target": "/Game/Textures/Effects/TinyStones",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\TinyStonesNormals.tif",
+      "target": "/Game/Textures/Effects/TinyStonesNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\Twinkle.png",
+      "target": "/Game/Textures/Effects/Twinkle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterDropParticle.tif",
+      "target": "/Game/Textures/Effects/WaterDropParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterfallDropTexture.tif",
+      "target": "/Game/Textures/Effects/WaterfallDropTexture",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterMistSoftParticle.tif",
+      "target": "/Game/Textures/Effects/WaterMistSoftParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterNormal.tif",
+      "target": "/Game/Textures/Effects/WaterNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterRippleEdgeParticle.tif",
+      "target": "/Game/Textures/Effects/WaterRippleEdgeParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WaterRipplesParticle.tif",
+      "target": "/Game/Textures/Effects/WaterRipplesParticle",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\wispySmoke.tif",
+      "target": "/Game/Textures/Effects/wispySmoke",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WispySmokeNormal.tif",
+      "target": "/Game/Textures/Effects/WispySmokeNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodAlbedo.tif",
+      "target": "/Game/Textures/Effects/WoodAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodBulletHoleAlbedo.tif",
+      "target": "/Game/Textures/Effects/WoodBulletHoleAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodBulletHoleDepth.tif",
+      "target": "/Game/Textures/Effects/WoodBulletHoleDepth",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodBulletHoleNormal.tif",
+      "target": "/Game/Textures/Effects/WoodBulletHoleNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodNormals.tif",
+      "target": "/Game/Textures/Effects/WoodNormals",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\WoodOcclusion.tif",
+      "target": "/Game/Textures/Effects/WoodOcclusion",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\woodSplintersAlbedo.tif",
+      "target": "/Game/Textures/Effects/woodSplintersAlbedo",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/Effects\\woodSplintersNormal.tif",
+      "target": "/Game/Textures/Effects/woodSplintersNormal",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Textures/UI\\Refresh.png",
+      "target": "/Game/Textures/UI/Refresh",
+      "type": "Texture2D"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-01.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_01",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-02.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_02",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-03.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_03",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-04.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_04",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-05.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_05",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-06.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_06",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-07.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_07",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-08.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_08",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-09.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_09",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-10.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_10",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-11.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_11",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-12.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_12",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-13.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_13",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-14.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_14",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-15.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_15",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-16.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_16",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-17.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_17",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-18.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_18",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-19.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_19",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-20.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_20",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-21.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_21",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-22.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_22",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-23.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_23",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-24.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_24",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-25.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_25",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-26.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_26",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-27.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_27",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-28.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_28",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-29.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_29",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-30.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_30",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-31.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_31",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-32.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_32",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-33.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_33",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-34.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_34",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-35.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_35",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-36.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_36",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-37.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_37",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-38.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_38",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-39.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_39",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-40.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_40",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-41.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_41",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-42.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_42",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-43.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_43",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-44.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_44",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-45.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_45",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-46.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_46",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-47.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_47",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-48.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_48",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-49.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_49",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\DM-CGS-50.wav",
+      "target": "/Game/Audio/SFX/DM_CGS_50",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Audio/SFX\\ExplosionSFX.wav",
+      "target": "/Game/Audio/SFX/ExplosionSFX",
+      "type": "SoundWave"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Fonts\\LiberationSans.ttf",
+      "target": "/Game/Fonts/LiberationSans",
+      "type": "Font"
+    },
+    {
+      "source": "C:/Users/TPOTMedXR/Documents/UE5/OrbitJump_UE5/Content\\Fonts\\PixelifySans-VariableFont_wght.ttf",
+      "target": "/Game/Fonts/PixelifySans-VariableFont_wght",
+      "type": "Font"
+    }
+  ],
+  "failed": [],
+  "skipped": []
+}
